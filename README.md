@@ -1,44 +1,28 @@
 # AI Engineer 365
 
-This repository documents my journey from complete beginner to AI Engineer through hands-on learning, coding exercises, and projects.
+My project-driven journey from complete beginner to AI Engineer.
 
-## What is inside
+## Current Focus
 
-- `hello.py` — my first basic Python program
-- `data_types.py` — practice with strings, integers, floats, booleans, and `type()`
-- `profile.py` — interactive profile program using user input, type conversion, and basic calculations
+**Python Foundations — CS50P**
 
-## How to run
+I am currently building a strong Python foundation through active coding, practice, debugging, and independent projects.
 
-Run any Python file from the Terminal using:
+## Repository Structure
 
-```bash
-python3 file_name.py
-```
+### `notes/`
+Concise notes, mistakes, debugging lessons, and key takeaways from my learning.
 
-Example:
+### `practice/`
+Code written while learning and experimenting with programming concepts.
 
-```bash
-python3 profile.py
-```
+### `projects/`
+Independent programs built to apply what I have learned.
 
-## Current Progress
+## Learning Method
 
-### Day 1
-- Terminal basics
-- VS Code setup
-- Python setup
-- Git and GitHub fundamentals
-- Markdown basics
-- `print()`, variables, strings, and `input()`
-
-### Day 2
-- Python data types: `str`, `int`, `float`, and `bool`
-- Checking data types with `type()`
-- Converting user input with `int()` and `float()`
-- Understanding `ValueError`
-- Building an interactive profile program
+Learn → Code → Experiment → Debug → Build → Review → Commit
 
 ## Goal
 
-Build strong software engineering and AI engineering foundations by learning concepts, applying them in code, and documenting the journey publicly.
+Build strong software engineering and AI engineering skills through consistent hands-on practice and real projects.
